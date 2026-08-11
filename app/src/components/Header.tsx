@@ -11,6 +11,7 @@ import { useAccount } from "@/contexts/AccountContext";
 const navLinks = [
   { path: "/", label: "Home" },
   { path: "/communities", label: "Explore" },
+  { path: "/tv", label: "Baraza TV" },
   { path: "/bounties", label: "Bounties" },
   { path: "/evaluate", label: "Evaluate" },
   { path: "/create/purpose", label: "Launch" },

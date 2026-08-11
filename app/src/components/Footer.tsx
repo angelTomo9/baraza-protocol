@@ -12,6 +12,7 @@ const links: Record<string, FooterLink[]> = {
   Product: [
     { label: "Home", to: "/" },
     { label: "Browse groups", to: "/communities" },
+    { label: "Baraza TV", to: "/tv" },
     { label: "Evaluate Best Practice", to: "/evaluate" },
     { label: "Launch a group", to: "/create" },
     { label: "How it Works", to: "/#how-it-works" },

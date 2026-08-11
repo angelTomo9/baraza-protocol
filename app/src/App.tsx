@@ -11,6 +11,7 @@ import AkiliChat from '@/akili/AkiliChat';
 import { AccountProvider } from '@/contexts/AccountContext';
 
 const Index = lazy(() => import('./pages/Index'));
+const BarazaTv = lazy(() => import('./pages/BarazaTv'));
 const Communities = lazy(() => import('./pages/Communities'));
 const Bounties = lazy(() => import('./pages/Bounties'));
 const BountyDetail = lazy(() => import('./pages/BountyDetail'));
@@ -46,6 +47,8 @@ const App: React.FC = () => {
             <Routes>
               <Route path="/" element={<Index />} />
               <Route path="/home" element={<Navigate to="/" replace />} />
+              <Route path="/tv" element={<BarazaTv />} />
+              <Route path="/baraza-tv" element={<Navigate to="/tv" replace />} />
               <Route path="/communities" element={<Communities />} />
               <Route path="/bounties" element={<Bounties />} />
               <Route path="/bounties/:bountyId" element={<BountyDetail />} />
